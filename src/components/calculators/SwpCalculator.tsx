@@ -91,34 +91,34 @@ export function SwpCalculator() {
             <Label htmlFor="total-investment">Total Investment (₹)</Label>
             <div className="flex items-center gap-2">
               <Input id="total-investment" value={totalInvestment.toLocaleString('en-IN')} onChange={(e) => setTotalInvestment(Number(e.target.value.replace(/,/g, '')))} />
-              <Button variant="outline" size="icon" onClick={() => handleTotalInvestmentChange(-1000)}>-</Button>
-              <Button variant="outline" size="icon" onClick={() => handleTotalInvestmentChange(1000)}>+</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleTotalInvestmentChange(-1000)}>-</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleTotalInvestmentChange(1000)}>+</Button>
             </div>
           </div>
           <div>
             <Label htmlFor="withdrawal">Withdrawal per month (₹)</Label>
             <div className="flex items-center gap-2">
               <Input id="withdrawal" value={withdrawal.toLocaleString('en-IN')} onChange={(e) => setWithdrawal(Number(e.target.value.replace(/,/g, '')))} />
-              <Button variant="outline" size="icon" onClick={() => handleWithdrawalChange(-100)}>-</Button>
-              <Button variant="outline" size="icon" onClick={() => handleWithdrawalChange(100)}>+</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleWithdrawalChange(-100)}>-</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleWithdrawalChange(100)}>+</Button>
             </div>
           </div>
           <div>
             <Label htmlFor="swp-rate">Expected rate of return (%)</Label>
             <div className="flex items-center gap-2">
               <Input id="swp-rate" value={rate} onChange={(e) => setRate(Number(e.target.value))} />
-              <Button variant="outline" size="icon" onClick={() => handleRateChange(-0.1)}>-</Button>
-              <Button variant="outline" size="icon" onClick={() => handleRateChange(0.1)}>+</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleRateChange(-0.1)}>-</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleRateChange(0.1)}>+</Button>
             </div>
           </div>
           <div>
             <Label htmlFor="swp-tenure">Tenure</Label>
             <div className="flex items-center gap-2">
               <Input id="swp-tenure" value={tenure} onChange={(e) => setTenure(Number(e.target.value))} />
-              <Button variant="outline" size="icon" onClick={() => handleTenureChange(-1)}>-</Button>
-              <Button variant="outline" size="icon" onClick={() => handleTenureChange(1)}>+</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleTenureChange(-1)}>-</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleTenureChange(1)}>+</Button>
               <Select value={tenureUnit} onValueChange={handleTenureUnitChange}>
-                <SelectTrigger>
+                <SelectTrigger className="w-[120px]">
                   <SelectValue placeholder="Select unit" />
                 </SelectTrigger>
                 <SelectContent>

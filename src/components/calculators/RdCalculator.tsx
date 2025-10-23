@@ -68,26 +68,26 @@ export function RdCalculator() {
             <Label htmlFor="monthly-investment">Monthly Investment (₹)</Label>
             <div className="flex items-center gap-2">
               <Input id="monthly-investment" value={monthlyInvestment.toLocaleString('en-IN')} onChange={(e) => setMonthlyInvestment(Number(e.target.value.replace(/,/g, '')))} />
-              <Button variant="outline" size="icon" onClick={() => handleMonthlyInvestmentChange(-100)}>-</Button>
-              <Button variant="outline" size="icon" onClick={() => handleMonthlyInvestmentChange(100)}>+</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleMonthlyInvestmentChange(-100)}>-</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleMonthlyInvestmentChange(100)}>+</Button>
             </div>
           </div>
           <div>
             <Label htmlFor="rd-rate">Annual Interest Rate (%)</Label>
             <div className="flex items-center gap-2">
               <Input id="rd-rate" value={rate} onChange={(e) => setRate(Number(e.target.value))} />
-              <Button variant="outline" size="icon" onClick={() => handleRateChange(-0.1)}>-</Button>
-              <Button variant="outline" size="icon" onClick={() => handleRateChange(0.1)}>+</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleRateChange(-0.1)}>-</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleRateChange(0.1)}>+</Button>
             </div>
           </div>
           <div>
             <Label htmlFor="rd-tenure">Tenure</Label>
             <div className="flex items-center gap-2">
               <Input id="rd-tenure" value={tenure} onChange={(e) => setTenure(Number(e.target.value))} />
-              <Button variant="outline" size="icon" onClick={() => handleTenureChange(-1)}>-</Button>
-              <Button variant="outline" size="icon" onClick={() => handleTenureChange(1)}>+</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleTenureChange(-1)}>-</Button>
+              <Button variant="outline" size="icon" className="h-10 w-10" onClick={() => handleTenureChange(1)}>+</Button>
               <Select value={tenureUnit} onValueChange={handleTenureUnitChange}>
-                <SelectTrigger>
+                <SelectTrigger className="w-[120px]">
                   <SelectValue placeholder="Select unit" />
                 </SelectTrigger>
                 <SelectContent>
